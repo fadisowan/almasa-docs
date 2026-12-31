@@ -1,0 +1,45 @@
+---
+/** Every section as a card with its picture, filtered by store style */
+import { Image } from 'astro:assets';
+import { base, cover, data, digits, MODES } from '../data/lib';
+const groups = [...new Set(data.sections.map((s: any) => s.group))] as string[];
+---
+<div class="catalog not-content">
+  <div class="catalog__bar" role="group" aria-label="فرز الأقسام بحسب نوع المتجر">
+    <button type="button" data-mode="" aria-pressed="true">الكل</button>
+    {Object.entries(MODES).map(([k, v]) => <button type="button" data-mode={k} aria-pressed="false">{v}</button>)}
+  </div>
+  <p class="catalog__count" aria-live="polite">الأقسام الظاهرة: {digits(data.sections.length)}</p>
+  {groups.map((g, i) => (
+    <section class="catalog__group">
+      <h2 id={`g-${i + 1}`}>{g}</h2>
+      <ul class="catalog__grid">
+        {data.sections.filter((s: any) => s.group === g).map((s: any) => (
+          <li data-modes={s.suits.join(' ')}>
+            <a href={`${base}/sections/${s.key}/`}>
+              {cover(s.key) && <Image src={cover(s.key)!} alt="" widths={[320, 640]} sizes="(max-width: 40rem) 100vw, 20rem" quality={75} />}
+              <strong>{s.name}</strong>
+              <span>{s.why}</span>
+              <small>{s.everywhere ? 'كل الأنماط' : s.suits.map((m: string) => MODES[m]).join('، ')}</small>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('.catalog');
+  const count = root?.querySelector('.catalog__count');
+  root?.querySelectorAll<HTMLButtonElement>('button[data-mode]').forEach((button) => button.addEventListener('click', () => {
+    const mode = button.dataset.mode!;
+    root.querySelectorAll('button[data-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+    let n = 0;
+    root.querySelectorAll<HTMLElement>('.catalog__group').forEach((g) => {
+      let any = false;
+      g.querySelectorAll<HTMLElement>('[data-modes]').forEach((li) => { const show = !mode || li.dataset.modes!.split(' ').includes(mode); li.hidden = !show; if (show) { any = true; n += 1; } });
+      g.hidden = !any;
+    });
+    if (count) count.textContent = `الأقسام الظاهرة: ${n.toLocaleString('ar-SA-u-nu-arab')}`;
+  }));
+</script>

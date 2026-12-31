@@ -1,0 +1,9 @@
+---
+/** The settings groups as numbered cards */
+import { base, data, digits } from '../data/lib';
+---
+<ol class="groups not-content">
+  {data.groups.map((g: any) => (
+    <li><a href={`${base}/settings/${g.slug}/`}><b aria-hidden="true">{g.n}</b><strong>{g.name}</strong><span>{g.about}</span><small>الخيارات: {digits(g.parts.reduce((n: number, p: any) => n + p.fields.length, 0))}</small></a></li>
+  ))}
+</ol>

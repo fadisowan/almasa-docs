@@ -1,0 +1,55 @@
+---
+/**
+ * The theme's fields with their kind, first value, explanation, values and pictures.
+ *   <Fields group="group-05" part={0} />   one heading of a settings group
+ *   <Fields section="hero" part={0} />     one heading of a section
+ *   <Fields section="hero" shared />       links to the shared options a section carries
+ *   <Fields common />                      the shared options themselves
+ */
+import { base, condition, data, explain, group, initial, kind, pictureName, section, shot, values, digits, type Field } from '../data/lib';
+import Shot from './Shot.astro';
+interface Props { group?: string; section?: string; part?: number; shared?: boolean; common?: boolean; fields?: Field[]; scope?: string; all?: Field[]; nested?: boolean; parent?: string }
+const p = Astro.props;
+const scope = p.scope ?? (p.group ? 'set' : p.common ? 'shared' : p.section!);
+const owner = p.group ? group(p.group) : p.section ? section(p.section) : null;
+const fields: Field[] = p.fields ?? (p.common ? data.shared : p.shared ? [] : owner.parts[p.part!].fields);
+const all: Field[] = p.all ?? (p.common ? data.shared : owner.parts.flatMap((x: any) => x.fields));
+const nested = p.nested ?? false;
+const rows = fields.map((f) => {
+  const note = explain(scope, f.id);
+  const list = values(f).map((o: any) => ({ ...o, text: note.options?.[o.value], first: (f.def ?? []).includes?.(o.value), name: pictureName(scope, f.id, o.value) }));
+  const shots = list.filter((o: any) => o.name);
+  const example = pictureName(scope, f.id, 'example');
+  const first = shots[0] && shot(shots[0].name), ratio = first ? first.width / first.height : 0;
+  return { f, note, list, shots, example, wide: ratio > 2.6, phone: ratio > 0 && ratio < 0.8, when: condition(f, all) };
+});
+const sharedNames = p.shared ? owner.shared.map((id: string) => data.shared.find((f: Field) => f.id === id)).filter(Boolean) : [];
+---
+{p.shared ? (
+  <ul class="opt-links not-content">{sharedNames.map((f: Field) => <li><a href={`${base}/shared/#o-${f.id}`}>{f.label}</a></li>)}</ul>
+) : (
+  <div class:list={['opts', 'not-content', { 'opts--nested': nested }]}>
+    {rows.map(({ f, note, list, shots, example, wide, phone, when }) => (
+      <div class="opt" data-field={`${scope}:${p.parent ?? ''}${f.id}`}>
+        {nested ? <h4 class="opt__name">{f.label}</h4> : <h3 class="opt__name" id={`o-${f.id}`}><a href={`#o-${f.id}`}>{f.label}</a></h3>}
+        <p class="opt__meta"><span class="opt__kind">{kind(f)}</span>{' '}{initial(f) && <span>الافتراضي: <b>{initial(f)}</b></span>}</p>
+        {(note.what || f.help) && <p class="opt__what">{[note.what, f.help].filter(Boolean).join(' ')}</p>}
+        {f.type !== 'boolean' && list.length > 0 && (list.some((o: any) => o.text) ? (
+          <dl class="opt__values">{list.map((o: any) => <div><dt>{o.label}{o.first && !o.label.includes('الافتراضي') && <small>الافتراضي</small>}</dt><dd>{o.text}</dd></div>)}</dl>
+        ) : (
+          <ul class="opt__chips" aria-label="القيم">{list.map((o: any) => <li class:list={{ 'is-first': o.first }}>{o.label}</li>)}</ul>
+        ))}
+        {shots.length > 0 && <div class:list={['shots', { 'shots--one': wide, 'shots--phone': phone }]}>{shots.map((o: any) => <Shot name={o.name} caption={o.label} alt={`${f.label}: ${o.label}`} half={!wide} phone={phone} />)}</div>}
+        {example && <div class="shots shots--one"><Shot name={example} caption="مثال من متجر تجريبي" alt={`${f.label}: مثال من متجر تجريبي`} /></div>}
+        {note.tip && <p class="opt__tip"><b>نصيحة:</b> {note.tip}</p>}
+        {when && <p class="opt__when">يظهر في المحرّر حين يكون {when}.</p>}
+        {f.fields && (
+          <details class="opt__items" open={f.fields.length <= 4}>
+            <summary>حقول كل بند ({digits(f.fields.length)})</summary>
+            <Astro.self fields={f.fields} scope={scope} all={[...all, ...f.fields]} nested />
+          </details>
+        )}
+      </div>
+    ))}
+  </div>
+)}

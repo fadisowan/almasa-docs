@@ -1,0 +1,13 @@
+---
+/** One screenshot from src/assets/shots by name, with the words under it. A missing name stops the build. */
+import { Image } from 'astro:assets';
+import { shot, cover } from '../data/lib';
+interface Props { name: string; alt: string; caption?: string; half?: boolean; eager?: boolean; phone?: boolean }
+const { name, alt, caption, half = false, eager = false, phone = false } = Astro.props;
+const image = name.startsWith('cover:') ? cover(name.slice(6)) : shot(name);
+if (!image && import.meta.env.PROD && !process.env.DRAFT) throw new Error(`لقطة غير موجودة: ${name}`);
+---
+<figure class:list={['shot', { 'shot--phone': phone }]}>
+  {image && <Image src={image} alt={alt} widths={[420, 800, image.width].filter((w, i, a) => w <= image.width && a.indexOf(w) === i)} sizes={phone ? '320px' : half ? '(max-width: 50rem) 100vw, 26rem' : '(max-width: 50rem) 100vw, 52rem'} loading={eager ? 'eager' : 'lazy'} quality={82} />}
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

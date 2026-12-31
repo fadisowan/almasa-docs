@@ -1,0 +1,10 @@
+---
+/** The parts of the ready home page of one style, in the theme's own order (STARTER_SETS) */
+import { Image } from 'astro:assets';
+import { base, cover, section } from '../data/lib';
+import { HOME } from '../data/home.mjs';
+const keys = (HOME as any)[Astro.props.mode] as string[];
+---
+<ol class="home-order not-content">
+  {keys.map((k) => section(k)).map((s: any) => <li><a href={`${base}/sections/${s.key}/`}><Image src={cover(s.key)!} alt="" width={240} quality={70} /><span><strong>{s.name}</strong>{s.why}</span></a></li>)}
+</ol>

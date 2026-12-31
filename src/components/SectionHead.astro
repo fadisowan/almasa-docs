@@ -1,0 +1,15 @@
+---
+/** The top of a section's page: its name in the editor, the styles it was drawn for, how many options, its picture */
+import { base, digits, MODES, section } from '../data/lib';
+import Shot from './Shot.astro';
+const s = section(Astro.props.section);
+const count = s.parts.reduce((n: number, g: any) => n + g.fields.length, 0) + s.shared.length;
+---
+<p class="lead">{s.why}</p>
+<dl class="facts not-content">
+  <div><dt>اسمه في المحرّر</dt><dd>{s.full}</dd></div>
+  <div><dt>يناسب</dt><dd>{s.everywhere ? 'كل الأنماط' : s.suits.map((m: string) => MODES[m]).join('، ')}</dd></div>
+  <div><dt>عدد الخيارات</dt><dd>{digits(count)}</dd></div>
+  <div><dt>المجموعة</dt><dd><a href={`${base}/sections/`}>{s.group}</a></dd></div>
+</dl>
+<div class="not-content"><Shot name={`cover:${s.key}`} alt={`قسم «${s.name}» في متجر تجريبي`} caption="من متجر تجريبي: الأسماء والأرقام في الصورة توضيحية" eager /></div>

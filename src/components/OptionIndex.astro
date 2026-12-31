@@ -1,0 +1,28 @@
+---
+/** Every theme setting by name, linked to its explanation, with a filter box */
+import { base, data, digits, initial } from '../data/lib';
+const total = data.groups.reduce((n: number, g: any) => n + g.parts.reduce((m: number, p: any) => m + p.fields.length, 0), 0);
+---
+<div class="index not-content">
+  <label class="index__find">البحث عن خيار باسمه<input type="search" placeholder="مثل: الشعار، السلة، واتساب" autocomplete="off" /></label>
+  <p class="index__count" aria-live="polite">الخيارات الظاهرة: {digits(total)}</p>
+  {data.groups.map((g: any) => (
+    <section>
+      <h2 id={g.slug}>{g.title}</h2>
+      <ul>{g.parts.flatMap((p: any) => p.fields).map((f: any) => <li><a href={`${base}/settings/${g.slug}/#o-${f.id}`}>{f.label}</a>{initial(f) && <span>{initial(f)}</span>}</li>)}</ul>
+    </section>
+  ))}
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('.index');
+  const plain = (s: string) => s.replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase();
+  root?.querySelector('input')?.addEventListener('input', (e) => {
+    const words = plain((e.target as HTMLInputElement).value).split(/\s+/).filter(Boolean); let n = 0;
+    root.querySelectorAll('section').forEach((s) => {
+      let any = false;
+      s.querySelectorAll<HTMLElement>('li').forEach((li) => { const t = plain(li.querySelector('a')!.textContent ?? ''); li.hidden = !words.every((w) => t.includes(w)); if (!li.hidden) { any = true; n += 1; } });
+      (s as HTMLElement).hidden = !any;
+    });
+    root.querySelector('.index__count')!.textContent = n ? `الخيارات الظاهرة: ${n.toLocaleString('ar-SA-u-nu-arab')}` : 'لا خيار بهذا الاسم';
+  });
+</script>

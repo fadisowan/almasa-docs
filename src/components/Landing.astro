@@ -1,0 +1,38 @@
+---
+/** The body of the first page: the five styles, then where to go next */
+import { Image } from 'astro:assets';
+import { base, data, digits, shot } from '../data/lib';
+const styles = [
+  ['coach', 'تدريب / كوتشينج', 'للجلسات والبرامج والدورات.'],
+  ['physical', 'منتجات مادية', 'للأزياء والبيت وكل ما يُشحن.'],
+  ['perfume', 'عطور', 'للعطور والعود والبوتيكات.'],
+  ['services', 'مقدّم خدمات', 'للاستشارات والمكاتب.'],
+  ['digital', 'منتجات رقمية', 'للقوالب والملفات والكتب.'],
+];
+const settings = data.groups.reduce((n: number, g: any) => n + g.parts.reduce((m: number, p: any) => m + p.fields.length, 0), 0);
+const links = [
+  ['guide/home', 'ترتيب الصفحة الرئيسية', 'ترتيب مقترح لكل نوع متجر.'],
+  ['sections', `الأقسام (${digits(data.sections.length)})`, 'كل قسم بصورته ومتى يُستعمل.'],
+  ['settings', `الإعدادات العامة (${digits(settings)})`, 'كل إعداد بقيمه وما يغيّره.'],
+  ['guide/header', 'الهيدر والقوائم', 'الشعار والقائمة وشريط الإعلان.'],
+  ['guide/colors', 'الألوان والخطوط', 'اللوحات الجاهزة بصورها.'],
+  ['guide/cards', 'بطاقة المنتج', 'سبعة أشكال وما يظهر فيها.'],
+  ['pages/product', 'صفحة المنتج', 'أربعة أشكال وما تحت زر الإضافة.'],
+  ['guide/images', 'مقاسات الصور', 'المقاس المناسب لكل حقل.'],
+  ['guide/troubleshooting', 'حل المشاكل', 'قسم لا يظهر، أو صورة مقصوصة.'],
+];
+---
+<div class="not-content">
+  <section class="land" aria-labelledby="land-styles">
+    <h2 id="land-styles">خمسة أنماط لخمسة أنواع من المتاجر</h2>
+    <p>نوع المتجر أول ما يُختار، ومعه يتغيّر الشكل والألوان والنصوص الافتراضية. الأقسام كلها متاحة في كل الأنماط.</p>
+    <ul class="land-styles">
+      {styles.map(([k, name, text]) => <li><a href={`${base}/styles/`}><Image src={shot(`mode-${k}-home`)!} alt="" widths={[480, 800]} sizes="(max-width: 50rem) 100vw, 34rem" quality={82} /><strong>{name}</strong>{text}</a></li>)}
+    </ul>
+  </section>
+  <section class="land" aria-labelledby="land-links">
+    <h2 id="land-links">إلى أين الآن؟</h2>
+    <ul class="land-links">{links.map(([to, name, text]) => <li><a href={`${base}/${to}/`}><strong>{name}</strong>{text}</a></li>)}</ul>
+  </section>
+  <aside class="land-help"><p>سؤال لا جواب له في الدليل؟ رابط الصفحة ولقطة من المحرّر يسرّعان المساعدة.</p><a href="https://wa.link/9eimbp">الدعم عبر واتساب</a></aside>
+</div>

@@ -297,6 +297,10 @@
    "slug": "docs/settings"
   },
   {
+   "label": "فهرس كل الخيارات",
+   "slug": "docs/options"
+  },
+  {
    "label": "١ · نوع المتجر",
    "slug": "docs/settings/group-01"
   },

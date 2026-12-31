@@ -1,0 +1,14 @@
+---
+/** Every picture field that states a size or a shape in the editor, read from the theme's own fields */
+import { base, data } from '../data/lib';
+const rows: { name: string; href: string; field: string; help: string }[] = [];
+const walk = (fields: any[], name: string, href: string) => fields.forEach((f) => {
+  if (f.format === 'image' && /\d|[٠-٩]|مربعة|طولية|عرضية/.test(f.help ?? '')) rows.push({ name, href, field: f.label, help: f.help });
+  if (f.fields) walk(f.fields, name, href);
+});
+data.sections.forEach((s: any) => s.parts.forEach((p: any) => walk(p.fields, s.name, `${base}/sections/${s.key}/`)));
+---
+<table>
+  <thead><tr><th scope="col">القسم</th><th scope="col">الحقل</th><th scope="col">المقاس في المحرّر</th></tr></thead>
+  <tbody>{rows.map((r) => <tr><td><a href={r.href}>{r.name}</a></td><td>{r.field}</td><td>{r.help}</td></tr>)}</tbody>
+</table>

@@ -1,0 +1,9 @@
+---
+/** Screenshots side by side: items = [[name, caption, alt?], …] */
+import Shot from './Shot.astro';
+interface Props { items: [string, string, string?][]; phone?: boolean; one?: boolean; about?: string }
+const { items, phone = false, one = false, about = '' } = Astro.props;
+---
+<div class:list={['shots', 'not-content', { 'shots--phone': phone, 'shots--one': one }]}>
+  {items.map(([name, caption, alt]) => <Shot name={name} caption={caption} alt={alt ?? `${about ? `${about}: ` : ''}${caption}`} half={!one} phone={phone} />)}
+</div>

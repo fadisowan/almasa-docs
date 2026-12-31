@@ -1,1 +1,17 @@
-{ "search.label": "بحث" }
+{
+  "search.label": "بحث في الدليل",
+  "sidebarNav.accessibleLabel": "أقسام الدليل",
+  "heading.anchorLabel": "رابط إلى «{{title}}»",
+  "themeSelect.accessibleLabel": "أرضية الدليل",
+  "404.text": "الصفحة غير موجودة. يمكن الوصول إليها من القائمة أو البحث.",
+  "pagefind.clear_search": "مسح",
+  "pagefind.load_more": "نتائج أكثر",
+  "pagefind.search_label": "بحث في الدليل",
+  "pagefind.filters_label": "تصفية",
+  "pagefind.zero_results": "لا نتائج لـ[SEARCH_TERM]",
+  "pagefind.many_results": "نتائج [SEARCH_TERM]: [COUNT]",
+  "pagefind.one_result": "نتيجة واحدة لـ[SEARCH_TERM]",
+  "pagefind.alt_search": "لا نتائج لـ[SEARCH_TERM]، وهذه نتائج [DIFFERENT_TERM]",
+  "pagefind.search_suggestion": "لا نتائج لـ[SEARCH_TERM]. كلمات قريبة:",
+  "pagefind.searching": "جارٍ البحث عن [SEARCH_TERM]"
+}

@@ -1,0 +1,33 @@
+---
+title: "شريط كلمات متحرك"
+description: "عبارات قصيرة تمرّ في شريط، ولكل عبارة أيقونة ورابط اختياريان."
+editUrl: false
+---
+
+import SectionHead from '../../../../components/SectionHead.astro';
+import Fields from '../../../../components/Fields.astro';
+
+<SectionHead section="marquee" />
+
+## متى يُستعمل
+
+بين قسمين طويلين لكسر الإيقاع، أو تحت واجهة الترحيب لتذكير سريع بما يميّز المتجر.
+
+**نصائح:**
+
+- من أربع عبارات إلى ثمان، كل واحدة من كلمتين إلى أربع.
+- الرسائل المهمة كالشحن والاسترجاع مكانها شريط المزايا، فالمتحرك يمرّ سريعاً.
+
+## المحتوى
+
+<Fields section="marquee" part={0} />
+
+## العرض والشكل
+
+<Fields section="marquee" part={1} />
+
+## المسافات والخلفية والعرض
+
+لهذا القسم أيضاً ٨ من [الخيارات المشتركة](/almasa-docs/docs/shared/) بين الأقسام، وكلها على «تلقائي» حتى تُغيَّر.
+
+<Fields section="marquee" shared />
