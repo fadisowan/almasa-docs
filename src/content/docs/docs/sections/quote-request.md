@@ -1,5 +1,5 @@
 ---
-title: "طلب عرض سعر"
+title: "نموذج طلب عرض سعر"
 description: "رسالة واتساب جاهزة يكمل العميل بنودها."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** خدمات
 
-![معاينة قسم طلب عرض سعر](../../../../assets/sections/quote-request.webp)
+![معاينة قسم نموذج طلب عرض سعر](../../../../assets/sections/quote-request.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

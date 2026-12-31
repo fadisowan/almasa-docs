@@ -1,5 +1,5 @@
 ---
-title: "صور مربعة (محسّنة)"
+title: "بانرات صور مربعة"
 description: "صور متجاورة، وكل صورة رابط."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** كل الأنماط
 
-![معاينة قسم صور مربعة (محسّنة)](../../../../assets/sections/enhanced-square-banners.webp)
+![معاينة قسم بانرات صور مربعة](../../../../assets/sections/enhanced-square-banners.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

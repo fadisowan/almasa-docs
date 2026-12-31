@@ -1,5 +1,5 @@
 ---
-title: "قائمة الأسعار"
+title: "قائمة أسعار الخدمات"
 description: "جدول بخدماتك وأسعارها."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** خدمات
 
-![معاينة قسم قائمة الأسعار](../../../../assets/sections/price-list.webp)
+![معاينة قسم قائمة أسعار الخدمات](../../../../assets/sections/price-list.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

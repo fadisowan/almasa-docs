@@ -1,5 +1,5 @@
 ---
-title: "ضمان"
+title: "ضمان المنتج"
 description: "ضمانك في سطر واضح."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** كل الأنماط
 
-![معاينة قسم ضمان](../../../../assets/sections/product-guarantee.webp)
+![معاينة قسم ضمان المنتج](../../../../assets/sections/product-guarantee.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

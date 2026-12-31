@@ -1,5 +1,5 @@
 ---
-title: "المنتجات الرقمية"
+title: "منتجات: ملفات رقمية"
 description: "بطاقات للملفات التي يحمّلها العميل بعد الدفع."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** رقمي
 
-![معاينة قسم المنتجات الرقمية](../../../../assets/sections/digital-products.webp)
+![معاينة قسم منتجات: ملفات رقمية](../../../../assets/sections/digital-products.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

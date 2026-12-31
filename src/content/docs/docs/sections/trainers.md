@@ -1,5 +1,5 @@
 ---
-title: "الفريق"
+title: "فريق العمل"
 description: "أشخاص فريقك بصورهم وأدوارهم."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** تدريب، خدمات
 
-![معاينة قسم الفريق](../../../../assets/sections/trainers.webp)
+![معاينة قسم فريق العمل](../../../../assets/sections/trainers.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

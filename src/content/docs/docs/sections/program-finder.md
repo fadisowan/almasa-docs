@@ -1,5 +1,5 @@
 ---
-title: "مساعد الاختيار"
+title: "أسئلة تساعد على الاختيار"
 description: "أسئلة قصيرة تنتهي بمنتج مقترح."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** كل الأنماط
 
-![معاينة قسم مساعد الاختيار](../../../../assets/sections/program-finder.webp)
+![معاينة قسم أسئلة تساعد على الاختيار](../../../../assets/sections/program-finder.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

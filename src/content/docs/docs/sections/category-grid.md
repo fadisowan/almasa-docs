@@ -1,5 +1,5 @@
 ---
-title: "شبكة التصنيفات"
+title: "التصنيفات بالصور"
 description: "تصنيفات متجرك بصورها."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** مادي، عطور، رقمي
 
-![معاينة قسم شبكة التصنيفات](../../../../assets/sections/category-grid.webp)
+![معاينة قسم التصنيفات بالصور](../../../../assets/sections/category-grid.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

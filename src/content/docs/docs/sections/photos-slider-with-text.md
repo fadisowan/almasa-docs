@@ -1,5 +1,5 @@
 ---
-title: "صور متحركة: بطاقات متجاورة"
+title: "سلايدر بطاقات صور ونص"
 description: "بطاقات متجاورة بصورة وعنوان وزر."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** كل الأنماط
 
-![معاينة قسم صور متحركة: بطاقات متجاورة](../../../../assets/sections/photos-slider-with-text.webp)
+![معاينة قسم سلايدر بطاقات صور ونص](../../../../assets/sections/photos-slider-with-text.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

@@ -1,5 +1,5 @@
 ---
-title: "لمن يناسب"
+title: "لمن يناسب المنتج"
 description: "لمن يناسب المنتج، ولمن قد لا يناسب."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** كل الأنماط
 
-![معاينة قسم لمن يناسب](../../../../assets/sections/product-audience.webp)
+![معاينة قسم لمن يناسب المنتج](../../../../assets/sections/product-audience.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

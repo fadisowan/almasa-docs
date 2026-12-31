@@ -1,5 +1,5 @@
 ---
-title: "الفروع"
+title: "فروع المتجر"
 description: "فروعك بعناوينها وساعات عملها وروابط الخريطة."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** عطور، مادي، خدمات
 
-![معاينة قسم الفروع](../../../../assets/sections/boutiques.webp)
+![معاينة قسم فروع المتجر](../../../../assets/sections/boutiques.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 

@@ -13,39 +13,39 @@
    "collapsed": true,
    "items": [
     {
-     "label": "رئيسية جاهزة حسب نوع المتجر",
+     "label": "صفحة رئيسية جاهزة حسب نوع المتجر",
      "slug": "docs/sections/starter"
     },
     {
-     "label": "واجهة الترحيب",
+     "label": "الواجهة الرئيسية (الهيرو)",
      "slug": "docs/sections/hero"
     },
     {
-     "label": "شريط نصوص متحرك",
+     "label": "شريط كلمات متحرك",
      "slug": "docs/sections/marquee"
     },
     {
-     "label": "شريط الثقة",
+     "label": "شريط مزايا المتجر",
      "slug": "docs/sections/trust-bar"
     },
     {
-     "label": "هل يبدو هذا مألوفاً؟",
+     "label": "مشكلات يعيشها العميل",
      "slug": "docs/sections/feelings"
     },
     {
-     "label": "نبذة تعريفية",
+     "label": "من نحن: نبذة وصورة",
      "slug": "docs/sections/about"
     },
     {
-     "label": "الفريق",
+     "label": "فريق العمل",
      "slug": "docs/sections/trainers"
     },
     {
-     "label": "ظهرنا في",
+     "label": "شعارات الشركاء والإعلام",
      "slug": "docs/sections/press"
     },
     {
-     "label": "أرقام",
+     "label": "أرقام وإنجازات",
      "slug": "docs/sections/stats"
     }
    ]
@@ -55,59 +55,59 @@
    "collapsed": true,
    "items": [
     {
-     "label": "الباقات",
+     "label": "منتجات: باقات ومقارنة",
      "slug": "docs/sections/packages"
     },
     {
-     "label": "رف دورات أو منتجات",
+     "label": "منتجات: شبكة أو سلايدر",
      "slug": "docs/sections/courses"
     },
     {
-     "label": "البرنامج المميز",
+     "label": "منتجات: برنامج مميز بتفاصيله",
      "slug": "docs/sections/featured-program"
     },
     {
-     "label": "المنتجات الرقمية",
+     "label": "منتجات: ملفات رقمية",
      "slug": "docs/sections/digital-products"
     },
     {
-     "label": "الكتاب المميز ورف الكتب",
+     "label": "منتجات: كتاب مميز ورف كتب",
      "slug": "docs/sections/books"
     },
     {
-     "label": "الاشتراك في المجتمع",
+     "label": "خطط الاشتراك",
      "slug": "docs/sections/membership"
     },
     {
-     "label": "إهداء برسالة",
+     "label": "منتجات: إهداء مع رسالة",
      "slug": "docs/sections/gift"
     },
     {
-     "label": "شبكة التصنيفات",
+     "label": "التصنيفات بالصور",
      "slug": "docs/sections/category-grid"
     },
     {
-     "label": "منتجات مميزة: تبويبات ومنتج بارز",
+     "label": "منتجات: تبويبات ومنتج بارز",
      "slug": "docs/sections/featured-products"
     },
     {
-     "label": "منتجات في قائمة مرقّمة",
+     "label": "منتجات: قائمة مرقّمة",
      "slug": "docs/sections/ranked"
     },
     {
-     "label": "عرض ينتهي",
+     "label": "منتجات: عرض بعدّاد تنازلي",
      "slug": "docs/sections/flash-deal"
     },
     {
-     "label": "منتجات تُشترى معاً: مجموعة تختارها",
+     "label": "منتجات: مجموعة تُشترى معاً",
      "slug": "docs/sections/bundle"
     },
     {
-     "label": "منتجات متحركة فوق صورة خلفية",
+     "label": "منتجات: سلايدر فوق صورة",
      "slug": "docs/sections/slider-products-with-header"
     },
     {
-     "label": "عرض لفترة محدودة",
+     "label": "بانر عرض أو تطبيق المتجر",
      "slug": "docs/sections/offer-banner"
     }
    ]
@@ -117,31 +117,31 @@
    "collapsed": true,
    "items": [
     {
-     "label": "مراحل المنهج: دائرة أو خط زمني",
+     "label": "خطوات العمل أو المنهج",
      "slug": "docs/sections/stages"
     },
     {
-     "label": "المخرجات والفوائد",
+     "label": "الفوائد والنتائج",
      "slug": "docs/sections/outcomes"
     },
     {
-     "label": "دراسات الحالة / أعمالنا",
+     "label": "أعمال سابقة ودراسات حالة",
      "slug": "docs/sections/case-studies"
     },
     {
-     "label": "معاينة أو تجربة",
+     "label": "عيّنة مجانية: صفحات أو صوت أو فيديو",
      "slug": "docs/sections/sample-preview"
     },
     {
-     "label": "آراء العملاء وقصص النجاح",
+     "label": "آراء العملاء",
      "slug": "docs/sections/stories"
     },
     {
-     "label": "صور العملاء",
+     "label": "صور من العملاء",
      "slug": "docs/sections/ugc-gallery"
     },
     {
-     "label": "تسوّق الإطلالة",
+     "label": "منتجات: تسوّق من الصورة",
      "slug": "docs/sections/shop-look"
     }
    ]
@@ -151,23 +151,23 @@
    "collapsed": true,
    "items": [
     {
-     "label": "نطاق الخدمة والتغطية",
+     "label": "ما تشمله الخدمة ومناطقها",
      "slug": "docs/sections/service-scope"
     },
     {
-     "label": "لقاءات مباشرة",
+     "label": "لقاءات وورش قادمة",
      "slug": "docs/sections/events"
     },
     {
-     "label": "طلب عرض سعر",
+     "label": "نموذج طلب عرض سعر",
      "slug": "docs/sections/quote-request"
     },
     {
-     "label": "حاسبة السعر",
+     "label": "حاسبة السعر التقديري",
      "slug": "docs/sections/price-calc"
     },
     {
-     "label": "قائمة الأسعار",
+     "label": "قائمة أسعار الخدمات",
      "slug": "docs/sections/price-list"
     },
     {
@@ -175,7 +175,7 @@
      "slug": "docs/sections/shipping-returns"
     },
     {
-     "label": "الفروع",
+     "label": "فروع المتجر",
      "slug": "docs/sections/boutiques"
     }
    ]
@@ -185,31 +185,31 @@
    "collapsed": true,
    "items": [
     {
-     "label": "البودكاست والفيديو",
+     "label": "حلقات بودكاست وفيديو",
      "slug": "docs/sections/podcast"
     },
     {
-     "label": "مقاطع قصيرة",
+     "label": "فيديوهات قصيرة (ريلز)",
      "slug": "docs/sections/reels"
     },
     {
-     "label": "المدوّنة: أحدث المقالات",
+     "label": "أحدث المقالات",
      "slug": "docs/sections/journal"
     },
     {
-     "label": "هدية مجانية",
+     "label": "ملف أو هدية مجانية",
      "slug": "docs/sections/lead-magnet"
     },
     {
-     "label": "مساعد الاختيار",
+     "label": "أسئلة تساعد على الاختيار",
      "slug": "docs/sections/program-finder"
     },
     {
-     "label": "أسئلة شائعة",
+     "label": "الأسئلة الشائعة",
      "slug": "docs/sections/faq"
     },
     {
-     "label": "الدعوة الأخيرة",
+     "label": "دعوة ختامية بزر",
      "slug": "docs/sections/final-cta"
     }
    ]
@@ -219,15 +219,15 @@
    "collapsed": true,
    "items": [
     {
-     "label": "حقائق المنتج",
+     "label": "معلومات سريعة عن المنتج",
      "slug": "docs/sections/product-facts"
     },
     {
-     "label": "وحدات المنهج ودروسها",
+     "label": "محتوى البرنامج ودروسه",
      "slug": "docs/sections/product-steps"
     },
     {
-     "label": "لمن يناسب",
+     "label": "لمن يناسب المنتج",
      "slug": "docs/sections/product-audience"
     },
     {
@@ -235,7 +235,7 @@
      "slug": "docs/sections/product-scent"
     },
     {
-     "label": "ضمان",
+     "label": "ضمان المنتج",
      "slug": "docs/sections/product-guarantee"
     },
     {
@@ -255,7 +255,7 @@
      "slug": "docs/sections/size-guide"
     },
     {
-     "label": "تفاصيل اللقاء",
+     "label": "تفاصيل اللقاء أو الورشة",
      "slug": "docs/sections/event-details"
     }
    ]
@@ -265,27 +265,27 @@
    "collapsed": true,
    "items": [
     {
-     "label": "صور متحركة: شريحة بعرض الصفحة",
+     "label": "سلايدر صور بعرض الصفحة",
      "slug": "docs/sections/enhanced-slider"
     },
     {
-     "label": "صور متحركة: بطاقات متجاورة",
+     "label": "سلايدر بطاقات صور ونص",
      "slug": "docs/sections/photos-slider-with-text"
     },
     {
-     "label": "صور مربعة (محسّنة)",
+     "label": "بانرات صور مربعة",
      "slug": "docs/sections/enhanced-square-banners"
     },
     {
-     "label": "روابط سريعة",
+     "label": "روابط سريعة بأيقونات",
      "slug": "docs/sections/main-links"
     },
     {
-     "label": "الماركات التجارية",
+     "label": "شعارات الماركات",
      "slug": "docs/sections/brands"
     },
     {
-     "label": "رفوف البوتيك",
+     "label": "رفوف متجاورة بصور",
      "slug": "docs/sections/shelves"
     }
    ]

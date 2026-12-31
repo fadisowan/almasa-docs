@@ -1,5 +1,5 @@
 ---
-title: "صور العملاء"
+title: "صور من العملاء"
 description: "صور عملائك مع أسماء حساباتهم."
 editUrl: false
 ---
@@ -8,7 +8,7 @@ editUrl: false
 
 **يناسب:** مادي، عطور، تدريب
 
-![معاينة قسم صور العملاء](../../../../assets/sections/ugc-gallery.webp)
+![معاينة قسم صور من العملاء](../../../../assets/sections/ugc-gallery.webp)
 
 القيمة بالخط العريض هي الافتراضية.
 
