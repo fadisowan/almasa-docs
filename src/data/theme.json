@@ -1009,6 +1009,40 @@
        ]
       },
       {
+       "id": "header_menu_style",
+       "type": "items",
+       "format": "dropdown-list",
+       "label": "طريقة عرض القائمة الرئيسية",
+       "help": "«قائمة بملء الشاشة» تناسب القوائم الطويلة.",
+       "options": [
+        {
+         "value": "links",
+         "label": "روابط في الهيدر"
+        },
+        {
+         "value": "sheet",
+         "label": "قائمة بملء الشاشة"
+        }
+       ],
+       "def": [
+        "links"
+       ]
+      },
+      {
+       "id": "enable_more_menu",
+       "type": "boolean",
+       "format": "switch",
+       "label": "طيّ الروابط الزائدة في زر «المزيد»",
+       "help": "مطفأ ← ما لا يتسع يبقى في القائمة الجانبية فقط.",
+       "def": false,
+       "when": [
+        {
+         "id": "header_menu_style",
+         "value": "links"
+        }
+       ]
+      },
+      {
        "id": "header_logo_size",
        "type": "items",
        "format": "dropdown-list",
@@ -1127,40 +1161,6 @@
        "multi": true,
        "def": [
         "wishlist"
-       ]
-      },
-      {
-       "id": "header_menu_style",
-       "type": "items",
-       "format": "dropdown-list",
-       "label": "طريقة عرض القائمة الرئيسية",
-       "help": "«قائمة بملء الشاشة» تناسب القوائم الطويلة.",
-       "options": [
-        {
-         "value": "links",
-         "label": "روابط في الهيدر"
-        },
-        {
-         "value": "sheet",
-         "label": "قائمة بملء الشاشة"
-        }
-       ],
-       "def": [
-        "links"
-       ]
-      },
-      {
-       "id": "enable_more_menu",
-       "type": "boolean",
-       "format": "switch",
-       "label": "طيّ الروابط الزائدة في زر «المزيد»",
-       "help": "مطفأ ← ما لا يتسع يبقى في القائمة الجانبية فقط.",
-       "def": false,
-       "when": [
-        {
-         "id": "header_menu_style",
-         "value": "links"
-        }
        ]
       },
       {
@@ -1681,63 +1681,6 @@
      "title": "",
      "fields": [
       {
-       "id": "product_index_show_breadcrumbs",
-       "type": "boolean",
-       "format": "switch",
-       "label": "مسار التنقل في صفحات التصنيفات والبحث",
-       "def": true
-      },
-      {
-       "id": "listing_cat_image",
-       "type": "boolean",
-       "format": "switch",
-       "label": "صورة التصنيف في رأس صفحته",
-       "help": "لا تظهر لتصنيف بلا صورة.",
-       "def": true
-      },
-      {
-       "id": "listing_cat_desc",
-       "type": "boolean",
-       "format": "switch",
-       "label": "وصف التصنيف تحت عنوانه",
-       "help": "ثلاثة أسطر على الأكثر.",
-       "def": true
-      },
-      {
-       "id": "listing_subcats",
-       "type": "boolean",
-       "format": "switch",
-       "label": "التصنيفات الفرعية تحت رأس الصفحة",
-       "help": "روابط سريعة، إن كان للتصنيف فروع.",
-       "def": false
-      },
-      {
-       "id": "listing_subcats_style",
-       "type": "items",
-       "format": "dropdown-list",
-       "label": "شكل التصنيفات الفرعية",
-       "help": "رقاقات بأسمائها، أو صور والاسم تحتها.",
-       "options": [
-        {
-         "value": "chips",
-         "label": "رقاقات (الافتراضي)"
-        },
-        {
-         "value": "images",
-         "label": "صور"
-        }
-       ],
-       "def": [
-        "chips"
-       ],
-       "when": [
-        {
-         "id": "listing_subcats",
-         "value": true
-        }
-       ]
-      },
-      {
        "id": "listing_cols_d",
        "type": "items",
        "format": "dropdown-list",
@@ -1831,6 +1774,63 @@
        "label": "قائمة الترتيب",
        "help": "خيارات الترتيب نفسها من إعدادات المتجر في سلة.",
        "def": true
+      },
+      {
+       "id": "product_index_show_breadcrumbs",
+       "type": "boolean",
+       "format": "switch",
+       "label": "مسار التنقل في صفحات التصنيفات والبحث",
+       "def": true
+      },
+      {
+       "id": "listing_cat_image",
+       "type": "boolean",
+       "format": "switch",
+       "label": "صورة التصنيف في رأس صفحته",
+       "help": "لا تظهر لتصنيف بلا صورة.",
+       "def": true
+      },
+      {
+       "id": "listing_cat_desc",
+       "type": "boolean",
+       "format": "switch",
+       "label": "وصف التصنيف تحت عنوانه",
+       "help": "ثلاثة أسطر على الأكثر.",
+       "def": true
+      },
+      {
+       "id": "listing_subcats",
+       "type": "boolean",
+       "format": "switch",
+       "label": "التصنيفات الفرعية تحت رأس الصفحة",
+       "help": "روابط سريعة، إن كان للتصنيف فروع.",
+       "def": false
+      },
+      {
+       "id": "listing_subcats_style",
+       "type": "items",
+       "format": "dropdown-list",
+       "label": "شكل التصنيفات الفرعية",
+       "help": "رقاقات بأسمائها، أو صور والاسم تحتها.",
+       "options": [
+        {
+         "value": "chips",
+         "label": "رقاقات (الافتراضي)"
+        },
+        {
+         "value": "images",
+         "label": "صور"
+        }
+       ],
+       "def": [
+        "chips"
+       ],
+       "when": [
+        {
+         "id": "listing_subcats",
+         "value": true
+        }
+       ]
       }
      ]
     }
@@ -2626,8 +2626,8 @@
   },
   {
    "n": "١١",
-   "name": "واتساب والأزرار العائمة",
-   "about": "",
+   "name": "الأزرار العائمة والتنقل",
+   "about": "واتساب وشريط الجوال",
    "parts": [
     {
      "title": "",
@@ -2719,18 +2719,9 @@
        "help": "لقارئ الشاشة وعند التأشير."
       }
      ]
-    }
-   ],
-   "slug": "group-11",
-   "title": "١١ · واتساب والأزرار العائمة"
-  },
-  {
-   "n": "١٢",
-   "name": "التنقل",
-   "about": "العودة للأعلى وشريط الجوال",
-   "parts": [
+    },
     {
-     "title": "",
+     "title": "التنقل",
      "fields": [
       {
        "id": "back_to_top",
@@ -2792,11 +2783,11 @@
      ]
     }
    ],
-   "slug": "group-12",
-   "title": "١٢ · التنقل"
+   "slug": "group-11",
+   "title": "١١ · الأزرار العائمة والتنقل"
   },
   {
-   "n": "١٣",
+   "n": "١٢",
    "name": "الحركة والمؤثرات",
    "about": "المستوى والسرعة والتمرير",
    "parts": [
@@ -2973,11 +2964,11 @@
      ]
     }
    ],
-   "slug": "group-13",
-   "title": "١٣ · الحركة والمؤثرات"
+   "slug": "group-12",
+   "title": "١٢ · الحركة والمؤثرات"
   },
   {
-   "n": "١٤",
+   "n": "١٣",
    "name": "المقالات",
    "about": "صندوق الكاتب",
    "parts": [
@@ -3057,11 +3048,11 @@
      ]
     }
    ],
-   "slug": "group-14",
-   "title": "١٤ · المقالات"
+   "slug": "group-13",
+   "title": "١٣ · المقالات"
   },
   {
-   "n": "١٥",
+   "n": "١٤",
    "name": "نافذة الخروج",
    "about": "العرض والتوقيت",
    "parts": [
@@ -3243,11 +3234,11 @@
      ]
     }
    ],
-   "slug": "group-15",
-   "title": "١٥ · نافذة الخروج"
+   "slug": "group-14",
+   "title": "١٤ · نافذة الخروج"
   },
   {
-   "n": "١٦",
+   "n": "١٥",
    "name": "متقدم",
    "about": "نادر الاستخدام",
    "parts": [
@@ -3265,8 +3256,8 @@
      ]
     }
    ],
-   "slug": "group-16",
-   "title": "١٦ · متقدم"
+   "slug": "group-15",
+   "title": "١٥ · متقدم"
   }
  ],
  "sections": [

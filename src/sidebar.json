@@ -341,28 +341,24 @@
    "slug": "docs/settings/group-10"
   },
   {
-   "label": "١١ · واتساب والأزرار العائمة",
+   "label": "١١ · الأزرار العائمة والتنقل",
    "slug": "docs/settings/group-11"
   },
   {
-   "label": "١٢ · التنقل",
+   "label": "١٢ · الحركة والمؤثرات",
    "slug": "docs/settings/group-12"
   },
   {
-   "label": "١٣ · الحركة والمؤثرات",
+   "label": "١٣ · المقالات",
    "slug": "docs/settings/group-13"
   },
   {
-   "label": "١٤ · المقالات",
+   "label": "١٤ · نافذة الخروج",
    "slug": "docs/settings/group-14"
   },
   {
-   "label": "١٥ · نافذة الخروج",
+   "label": "١٥ · متقدم",
    "slug": "docs/settings/group-15"
-  },
-  {
-   "label": "١٦ · متقدم",
-   "slug": "docs/settings/group-16"
   }
  ]
 }
