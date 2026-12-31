@@ -1,0 +1,364 @@
+{
+ "sections": [
+  {
+   "label": "كل الأقسام",
+   "slug": "docs/sections"
+  },
+  {
+   "label": "الخيارات المشتركة",
+   "slug": "docs/shared"
+  },
+  {
+   "label": "البداية والتعريف",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "رئيسية جاهزة حسب نوع المتجر",
+     "slug": "docs/sections/starter"
+    },
+    {
+     "label": "واجهة الترحيب",
+     "slug": "docs/sections/hero"
+    },
+    {
+     "label": "شريط نصوص متحرك",
+     "slug": "docs/sections/marquee"
+    },
+    {
+     "label": "شريط الثقة",
+     "slug": "docs/sections/trust-bar"
+    },
+    {
+     "label": "هل يبدو هذا مألوفاً؟",
+     "slug": "docs/sections/feelings"
+    },
+    {
+     "label": "نبذة تعريفية",
+     "slug": "docs/sections/about"
+    },
+    {
+     "label": "الفريق",
+     "slug": "docs/sections/trainers"
+    },
+    {
+     "label": "ظهرنا في",
+     "slug": "docs/sections/press"
+    },
+    {
+     "label": "أرقام",
+     "slug": "docs/sections/stats"
+    }
+   ]
+  },
+  {
+   "label": "البيع والعروض",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "الباقات",
+     "slug": "docs/sections/packages"
+    },
+    {
+     "label": "رف دورات أو منتجات",
+     "slug": "docs/sections/courses"
+    },
+    {
+     "label": "البرنامج المميز",
+     "slug": "docs/sections/featured-program"
+    },
+    {
+     "label": "المنتجات الرقمية",
+     "slug": "docs/sections/digital-products"
+    },
+    {
+     "label": "الكتاب المميز ورف الكتب",
+     "slug": "docs/sections/books"
+    },
+    {
+     "label": "الاشتراك في المجتمع",
+     "slug": "docs/sections/membership"
+    },
+    {
+     "label": "إهداء برسالة",
+     "slug": "docs/sections/gift"
+    },
+    {
+     "label": "شبكة التصنيفات",
+     "slug": "docs/sections/category-grid"
+    },
+    {
+     "label": "منتجات مميزة: تبويبات ومنتج بارز",
+     "slug": "docs/sections/featured-products"
+    },
+    {
+     "label": "منتجات في قائمة مرقّمة",
+     "slug": "docs/sections/ranked"
+    },
+    {
+     "label": "عرض ينتهي",
+     "slug": "docs/sections/flash-deal"
+    },
+    {
+     "label": "منتجات تُشترى معاً: مجموعة تختارها",
+     "slug": "docs/sections/bundle"
+    },
+    {
+     "label": "منتجات متحركة فوق صورة خلفية",
+     "slug": "docs/sections/slider-products-with-header"
+    },
+    {
+     "label": "عرض لفترة محدودة",
+     "slug": "docs/sections/offer-banner"
+    }
+   ]
+  },
+  {
+   "label": "الإقناع والثقة",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "مراحل المنهج: دائرة أو خط زمني",
+     "slug": "docs/sections/stages"
+    },
+    {
+     "label": "المخرجات والفوائد",
+     "slug": "docs/sections/outcomes"
+    },
+    {
+     "label": "دراسات الحالة / أعمالنا",
+     "slug": "docs/sections/case-studies"
+    },
+    {
+     "label": "معاينة أو تجربة",
+     "slug": "docs/sections/sample-preview"
+    },
+    {
+     "label": "آراء العملاء وقصص النجاح",
+     "slug": "docs/sections/stories"
+    },
+    {
+     "label": "صور العملاء",
+     "slug": "docs/sections/ugc-gallery"
+    },
+    {
+     "label": "تسوّق الإطلالة",
+     "slug": "docs/sections/shop-look"
+    }
+   ]
+  },
+  {
+   "label": "الخدمات واللقاءات",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "نطاق الخدمة والتغطية",
+     "slug": "docs/sections/service-scope"
+    },
+    {
+     "label": "لقاءات مباشرة",
+     "slug": "docs/sections/events"
+    },
+    {
+     "label": "طلب عرض سعر",
+     "slug": "docs/sections/quote-request"
+    },
+    {
+     "label": "حاسبة السعر",
+     "slug": "docs/sections/price-calc"
+    },
+    {
+     "label": "قائمة الأسعار",
+     "slug": "docs/sections/price-list"
+    },
+    {
+     "label": "الشحن والإرجاع",
+     "slug": "docs/sections/shipping-returns"
+    },
+    {
+     "label": "الفروع",
+     "slug": "docs/sections/boutiques"
+    }
+   ]
+  },
+  {
+   "label": "المحتوى والتفاعل",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "البودكاست والفيديو",
+     "slug": "docs/sections/podcast"
+    },
+    {
+     "label": "مقاطع قصيرة",
+     "slug": "docs/sections/reels"
+    },
+    {
+     "label": "المدوّنة: أحدث المقالات",
+     "slug": "docs/sections/journal"
+    },
+    {
+     "label": "هدية مجانية",
+     "slug": "docs/sections/lead-magnet"
+    },
+    {
+     "label": "مساعد الاختيار",
+     "slug": "docs/sections/program-finder"
+    },
+    {
+     "label": "أسئلة شائعة",
+     "slug": "docs/sections/faq"
+    },
+    {
+     "label": "الدعوة الأخيرة",
+     "slug": "docs/sections/final-cta"
+    }
+   ]
+  },
+  {
+   "label": "أقسام صفحة المنتج",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "حقائق المنتج",
+     "slug": "docs/sections/product-facts"
+    },
+    {
+     "label": "وحدات المنهج ودروسها",
+     "slug": "docs/sections/product-steps"
+    },
+    {
+     "label": "لمن يناسب",
+     "slug": "docs/sections/product-audience"
+    },
+    {
+     "label": "هرم الرائحة",
+     "slug": "docs/sections/product-scent"
+    },
+    {
+     "label": "ضمان",
+     "slug": "docs/sections/product-guarantee"
+    },
+    {
+     "label": "ماذا ستحصل عليه",
+     "slug": "docs/sections/whats-included"
+    },
+    {
+     "label": "التوافق والتحديثات",
+     "slug": "docs/sections/digital-specs"
+    },
+    {
+     "label": "المواد والعناية",
+     "slug": "docs/sections/materials-care"
+    },
+    {
+     "label": "دليل المقاسات",
+     "slug": "docs/sections/size-guide"
+    },
+    {
+     "label": "تفاصيل اللقاء",
+     "slug": "docs/sections/event-details"
+    }
+   ]
+  },
+  {
+   "label": "صور وروابط",
+   "collapsed": true,
+   "items": [
+    {
+     "label": "صور متحركة: شريحة بعرض الصفحة",
+     "slug": "docs/sections/enhanced-slider"
+    },
+    {
+     "label": "صور متحركة: بطاقات متجاورة",
+     "slug": "docs/sections/photos-slider-with-text"
+    },
+    {
+     "label": "صور مربعة (محسّنة)",
+     "slug": "docs/sections/enhanced-square-banners"
+    },
+    {
+     "label": "روابط سريعة",
+     "slug": "docs/sections/main-links"
+    },
+    {
+     "label": "الماركات التجارية",
+     "slug": "docs/sections/brands"
+    },
+    {
+     "label": "رفوف البوتيك",
+     "slug": "docs/sections/shelves"
+    }
+   ]
+  }
+ ],
+ "settings": [
+  {
+   "label": "كل المجموعات",
+   "slug": "docs/settings"
+  },
+  {
+   "label": "١ · نوع المتجر",
+   "slug": "docs/settings/group-01"
+  },
+  {
+   "label": "٢ · الألوان",
+   "slug": "docs/settings/group-02"
+  },
+  {
+   "label": "٣ · الخطوط والأشكال",
+   "slug": "docs/settings/group-03"
+  },
+  {
+   "label": "٤ · شريط الإعلان",
+   "slug": "docs/settings/group-04"
+  },
+  {
+   "label": "٥ · الهيدر",
+   "slug": "docs/settings/group-05"
+  },
+  {
+   "label": "٦ · بطاقة المنتج",
+   "slug": "docs/settings/group-06"
+  },
+  {
+   "label": "٧ · صفحة التصنيف والبحث",
+   "slug": "docs/settings/group-07"
+  },
+  {
+   "label": "٨ · صفحة المنتج",
+   "slug": "docs/settings/group-08"
+  },
+  {
+   "label": "٩ · السلة",
+   "slug": "docs/settings/group-09"
+  },
+  {
+   "label": "١٠ · الفوتر",
+   "slug": "docs/settings/group-10"
+  },
+  {
+   "label": "١١ · واتساب والأزرار العائمة",
+   "slug": "docs/settings/group-11"
+  },
+  {
+   "label": "١٢ · التنقل",
+   "slug": "docs/settings/group-12"
+  },
+  {
+   "label": "١٣ · الحركة والمؤثرات",
+   "slug": "docs/settings/group-13"
+  },
+  {
+   "label": "١٤ · المقالات",
+   "slug": "docs/settings/group-14"
+  },
+  {
+   "label": "١٥ · نافذة الخروج",
+   "slug": "docs/settings/group-15"
+  },
+  {
+   "label": "١٦ · متقدم",
+   "slug": "docs/settings/group-16"
+  }
+ ]
+}
