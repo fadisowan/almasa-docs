@@ -70,6 +70,7 @@ export default defineConfig({
             { label: 'حل المشاكل', slug: 'docs/guide/troubleshooting' },
             { label: 'الأسئلة الشائعة', slug: 'docs/faq' },
             { label: 'سجل التحديثات', slug: 'docs/changelog' },
+            { label: 'كيف تقيّم الثيم', slug: 'docs/guide/rate' },
           ],
         },
       ],
